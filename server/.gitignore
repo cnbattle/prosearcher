@@ -1,0 +1,8 @@
+vendor/
+resource/dist
+uploads
+log
+config.yaml
+tmp*
+data-api*
+pro-searcher*
